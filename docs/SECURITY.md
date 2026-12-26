@@ -21,6 +21,6 @@ Not defended:
 - Responses are read into memory up to the cap; the timeout is 10 seconds by default and applies per socket operation.
 - The schema validator is a subset of JSON Schema; `format` is ignored, so it does not catch format violations.
 - Header values from `CONTRACT_AUTH_HEADER` are validated for shape only; their content is trusted.
-- Supply chain: PyYAML is the only runtime dependency. Mitigation: Dependabot weekly updates, actions pinned to major versions, minimal workflow permissions, and `gitleaks` in the local gates and CI.
+- Supply chain: PyYAML is the only runtime dependency. Mitigation: actions pinned to major versions, minimal workflow permissions, and `gitleaks` in the local gates and CI.
 
 To report a vulnerability, see [SECURITY.md](../SECURITY.md).
